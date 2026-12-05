@@ -1,34 +1,31 @@
-# 👋 Hi, I'm Qaisar Rafique
+# Qaisar Rafique
 
-**Linux | Cloud & DevOps — learning in public, one step a day.**
+Founder of **Basalt Linux**, a free and open-source Linux distribution based on Debian. These days I am learning **Cloud & DevOps** — how servers and websites are run in the real world — and I document each step here as I go.
 
----
+## What I do
 
-## 📌 About Me
+- Maintain Basalt Linux — released publicly, with its own APT repository, website and community
+- Build tools of my own, including **Structura**, a VS Code extension
+- Learn in public: practise first on my own machine, then write it down
 
-- 🐧 Maker of **Basalt Linux** — a free, open-source Linux distribution based on Debian
-- ☁️ Now learning **Cloud & DevOps**: servers, hosting, and how systems run in production
-- 🛠️ I learn by building — every step is practised on my own machine first, then documented
-- 📍 Based in Pakistan · Independent Developer
-
-## 🚀 What I'm Learning
+## Currently learning
 
 - Linux server administration (Debian)
-- Web servers & hosting fundamentals — how a website goes live, from a local server to real hosting
+- Web servers and hosting — from a first local server to real deployments
 - Git & GitHub
-- Roadmap ahead: Docker → AWS → CI/CD → Kubernetes
+- Next: Docker, then AWS, CI/CD and Kubernetes
 
-## 🧰 Tools I Use
+## My work
 
-- Linux (Debian) · Bash / Terminal
-- Git & GitHub
-- Python (local servers & scripting basics)
+- **Basalt Linux** — [Website](https://basaltlinux.gitlab.io) · [GitLab](https://gitlab.com/basalt-linux) · [SourceForge](https://sourceforge.net/projects/basalt-linux/)
+- **Structura** — VS Code extension for drag & drop code refactoring — [GitHub](https://github.com/devopsbyqaisar/structura-vscode) · [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=ByQaisar.structura-code-reorder&ssr=false#overview)
 
-## 📂 Featured Work
+## Find me
 
-- **[Basalt Linux](https://basaltlinux.gitlab.io)** — my own Linux distribution, built and released publicly
-- **Structura** — my VS Code extension (drag & drop code refactor), live on the Visual Studio Marketplace
+- YouTube — https://youtube.com/@basaltlinux
+- Discord — https://discord.gg/7ZqznvHU3a
+- Telegram — https://t.me/basaltlinuxofficial
 
-## 🎯 Goal
+## Goal
 
-To build reliable, secure, cloud-ready systems — and offer them as a service.
+To run reliable, secure, cloud-based systems for clients — and build that into a service of my own.
