@@ -1,16 +1,34 @@
-## Hi there 👋
+# 👋 Hi, I'm Qaisar Rafique
 
-<!--
-**devopsbyqaisar/devopsbyqaisar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Linux | Cloud & DevOps — learning in public, one step a day.**
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📌 About Me
+
+- 🐧 Maker of **Basalt Linux** — a free, open-source Linux distribution based on Debian
+- ☁️ Now learning **Cloud & DevOps**: servers, hosting, and how systems run in production
+- 🛠️ I learn by building — every step is practised on my own machine first, then documented
+- 📍 Based in Pakistan · Independent Developer
+
+## 🚀 What I'm Learning
+
+- Linux server administration (Debian)
+- Web servers & hosting fundamentals — how a website goes live, from a local server to real hosting
+- Git & GitHub
+- Roadmap ahead: Docker → AWS → CI/CD → Kubernetes
+
+## 🧰 Tools I Use
+
+- Linux (Debian) · Bash / Terminal
+- Git & GitHub
+- Python (local servers & scripting basics)
+
+## 📂 Featured Work
+
+- **[Basalt Linux](https://basaltlinux.gitlab.io)** — my own Linux distribution, built and released publicly
+- **Structura** — my VS Code extension (drag & drop code refactor), live on the Visual Studio Marketplace
+
+## 🎯 Goal
+
+To build reliable, secure, cloud-ready systems — and offer them as a service.
