@@ -1,12 +1,12 @@
 # Qaisar Rafique
 
-Founder of **Basalt Linux**, a free and open-source Linux distribution based on Debian. These days I am learning **Cloud & DevOps** — how servers and websites are run in the real world — and I document each step here as I go.
+Linux background, now learning **Cloud & DevOps** — how servers and websites are run in the real world. I practise on my own machine first, then write each step down here.
 
-## What I do
+## Experience
 
-- Maintain Basalt Linux — released publicly, with its own APT repository, website and community
-- Build tools of my own, including **Structura**, a VS Code extension
-- Learn in public: practise first on my own machine, then write it down
+**Creator and Developer — Basalt Linux**
+A free and open-source Linux distribution based on Debian, released publicly with its own APT repository and website.
+[Website](https://basaltlinux.gitlab.io)
 
 ## Currently learning
 
@@ -15,16 +15,9 @@ Founder of **Basalt Linux**, a free and open-source Linux distribution based on 
 - Git & GitHub
 - Next: Docker, then AWS, CI/CD and Kubernetes
 
-## My work
+## Other work
 
-- **Basalt Linux** — [Website](https://basaltlinux.gitlab.io) · [GitLab](https://gitlab.com/basalt-linux) · [SourceForge](https://sourceforge.net/projects/basalt-linux/)
-- **Structura** — VS Code extension for drag & drop code refactoring — [GitHub](https://github.com/devopsbyqaisar/structura-vscode) · [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=ByQaisar.structura-code-reorder&ssr=false#overview)
-
-## Find me
-
-- YouTube — https://youtube.com/@basaltlinux
-- Discord — https://discord.gg/7ZqznvHU3a
-- Telegram — https://t.me/basaltlinuxofficial
+- **Structura** — VS Code extension for drag & drop code refactoring — [GitHub](https://github.com/devopsbyqaisar/structura-vscode) · [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=ByQaisar.structura-code-reorder)
 
 ## Goal
 
