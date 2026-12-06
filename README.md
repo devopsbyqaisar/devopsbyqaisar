@@ -2,12 +2,6 @@
 
 Linux background, now learning **Cloud & DevOps** — how servers and websites are run in the real world. I practise on my own machine first, then write each step down here.
 
-## Experience
-
-**Creator and Developer — Basalt Linux**
-A free and open-source Linux distribution based on Debian, released publicly with its own APT repository and website.
-[Website](https://basaltlinux.gitlab.io)
-
 ## Currently learning
 
 - Linux server administration (Debian)
